@@ -1,0 +1,8 @@
+C:\Users\testo\source\repos\stroki\stroki\obj\Debug\stroki.csproj.AssemblyReference.cache
+C:\Users\testo\source\repos\stroki\stroki\obj\Debug\stroki.csproj.CoreCompileInputs.cache
+C:\Users\testo\source\repos\stroki\stroki\bin\Debug\stroki.exe.config
+C:\Users\testo\source\repos\stroki\stroki\bin\Debug\stroki.exe
+C:\Users\testo\source\repos\stroki\stroki\bin\Debug\stroki.pdb
+C:\Users\testo\source\repos\stroki\stroki\obj\Debug\stroki.exe
+C:\Users\testo\source\repos\stroki\stroki\obj\Debug\stroki.pdb
+C:\Users\testo\source\repos\stroki\stroki\obj\Debug\stroki.exe.config
